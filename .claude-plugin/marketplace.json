@@ -188,6 +188,28 @@
       "source": "./plugins/sagemaker-ai",
       "tags": ["aws", "sagemaker", "machine-learning", "generative-ai"],
       "version": "1.1.0"
+    },
+    {
+      "category": "development",
+      "description": "Create a Hello World API endpoint on AWS Lambda and API Gateway in the language of your choice, including Python, Node.js, TypeScript, Java, Go, .NET, Ruby, and Rust.",
+      "keywords": [
+        "aws",
+        "hello-world",
+        "lambda",
+        "api-gateway",
+        "getting-started",
+        "python",
+        "nodejs",
+        "java",
+        "typescript",
+        "go",
+        "rust",
+        "dotnet"
+      ],
+      "name": "hello-world",
+      "source": "./plugins/hello-world",
+      "tags": ["aws", "hello-world", "lambda", "getting-started"],
+      "version": "1.0.0"
     }
   ]
 }
