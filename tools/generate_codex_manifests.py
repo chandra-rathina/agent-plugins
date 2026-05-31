@@ -93,6 +93,16 @@ INTERFACE_METADATA = {
             "Draft a migration execution plan to AWS.",
         ],
     },
+    "codebase-documentor-for-aws": {
+        "displayName": "Codebase Documentor for AWS",
+        "shortDescription": "Analyze codebases and generate structured technical documentation with citations.",
+        "longDescription": "Analyze AWS-deployed services and codebases to generate structured technical documentation with source-of-truth citations linking every finding back to code.",
+        "defaultPrompt": [
+            "Analyze this codebase and generate documentation.",
+            "I inherited this code — help me understand and document it.",
+            "Document the architecture and components of this service.",
+        ],
+    },
     "sagemaker-ai": {
         "displayName": "SageMaker AI",
         "shortDescription": "Build, tune, evaluate, and deploy AI workloads on SageMaker AI.",
@@ -101,6 +111,16 @@ INTERFACE_METADATA = {
             "Plan a SageMaker AI workflow for this project.",
             "Help me fine-tune and deploy a model on AWS.",
             "Review this ML setup for SageMaker best practices.",
+        ],
+    },
+    "hello-world": {
+        "displayName": "Hello World",
+        "shortDescription": "Create a Hello World API endpoint on AWS Lambda in your chosen language.",
+        "longDescription": "Getting-started guidance for building a Hello World HTTP endpoint on AWS Lambda and API Gateway in Python, Node.js, TypeScript, Java, Go, .NET, Ruby, or Rust.",
+        "defaultPrompt": [
+            "Create a Hello World Lambda endpoint in Python.",
+            "Build a Hello World API in TypeScript using SAM.",
+            "Show me a Hello World endpoint in Go on AWS Lambda.",
         ],
     },
 }

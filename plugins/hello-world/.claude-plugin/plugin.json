@@ -1,0 +1,25 @@
+{
+  "author": {
+    "name": "Amazon Web Services"
+  },
+  "description": "Create a Hello World API endpoint on AWS Lambda and API Gateway in the language of your choice.",
+  "homepage": "https://github.com/awslabs/agent-plugins",
+  "keywords": [
+    "aws",
+    "hello-world",
+    "lambda",
+    "api-gateway",
+    "getting-started",
+    "python",
+    "nodejs",
+    "java",
+    "typescript",
+    "go",
+    "rust",
+    "dotnet"
+  ],
+  "license": "Apache-2.0",
+  "name": "hello-world",
+  "repository": "https://github.com/awslabs/agent-plugins",
+  "version": "1.0.0"
+}
